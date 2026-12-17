@@ -1,0 +1,8 @@
+{
+  "name": "territorios",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "seed": "node --env-file=.env scripts/seed.js" },
+  "dependencies": { "mongodb": "^6.10.0" },
+  "engines": { "node": ">=20" }
+}
